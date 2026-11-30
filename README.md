@@ -25,7 +25,7 @@ python -m pip install --upgrade -r requirements.txt
 ## Run
 
 ```powershell
-py -3 cipher_suite.py
+python cipher_suite.py
 ```
 
 Or double-click `run_windows.bat`.
