@@ -2,10 +2,6 @@
 
 A local Python desktop utility for encoding/decoding, quick data tools, and basic file inspection.
 
-## Fix included
-
-This build removes the unsupported `placeholder_text` argument from `CTkTextbox`. Some CustomTkinter versions reject that argument, which caused the startup error reported by the user. The text areas still work normally; the short usage hints appear in the section labels/subtitles.
-
 ## Requirements
 
 - Windows 10/11
@@ -61,3 +57,9 @@ py -m unittest discover -s tests -v
 ```
 
 The GUI itself requires a desktop session and a working Tk installation.
+
+
+## Latest Fix
+
+This build removes the unsupported `placeholder_text` argument from `CTkTextbox`. Some CustomTkinter versions reject that argument, which caused the startup error reported by the user. The text areas still work normally; the short usage hints appear in the section labels/subtitles.
+
