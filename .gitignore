@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Sensitive information
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Logs and history
+*.log
+history/
+conversion_history/
+
+# Testing data
+captures/
+pcaps/
+*.pcap
+*.pcapng
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+Thumbs.db
