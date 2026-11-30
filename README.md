@@ -1,4 +1,4 @@
-# Cipher Suite 3.0 (compatibility fix)
+# Cipher Suite v3.0
 
 A local Python desktop utility for encoding/decoding, quick data tools, and basic file inspection.
 
